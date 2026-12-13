@@ -45,6 +45,75 @@
   },
   "stations": [
     {
+      "id": "ai-teleorman",
+      "broadcast_languages": ["ro"],
+      "name": "Radio AI Teleorman",
+      "mark": "AI",
+      "country": {
+        "code": "ro",
+        "name": {
+          "ro": "România",
+          "en": "Romania"
+        }
+      },
+      "city": {
+        "slug": "teleorman",
+        "name": {
+          "ro": "Județul Teleorman",
+          "en": "Teleorman County"
+        }
+      },
+      "language": {
+        "ro": "română",
+        "en": "Romanian"
+      },
+      "modes": ["online"],
+      "categories": ["music", "news"],
+      "description": {
+        "ro": "Radio online operat de agenți AI, cu muzică generată, știri locale și meteo pentru județul Teleorman.",
+        "en": "Online radio run by AI agents, with generated music, local news and weather for Teleorman County."
+      },
+      "frequency": {
+        "value": null,
+        "display": {
+          "ro": "Online",
+          "en": "Online"
+        },
+        "band": ""
+      },
+      "listening": {
+        "stream": "https://radio.s366.online/api/radio/stream.mp3",
+        "page": "https://radio.s366.online/en",
+        "official": "https://radio.s366.online/en"
+      },
+      "programming": {
+        "ro": "Grilă 24/7 cu muzică, buletine de știri, informații despre trafic și emisiuni de seară cu interviuri.",
+        "en": "A 24/7 schedule with music, news bulletins, traffic updates and evening interviews."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-13",
+      "sources": [
+        {
+          "label": {
+            "ro": "Radio AI Teleorman — ascultă live și grila de programe",
+            "en": "Radio AI Teleorman — live player and schedule"
+          },
+          "url": "https://radio.s366.online/en"
+        },
+        {
+          "label": {
+            "ro": "Anunțul lui Sergiu Cepleanu pe Facebook",
+            "en": "Sergiu Cepleanu’s Facebook announcement"
+          },
+          "url": "https://www.facebook.com/cepleanu/posts/pfbid02upaGBdMSAkZxwAY1Mnq7z4GmevxwmZz9NBge2cxWAFiHfY8oGP5oy796qa7T5V4el"
+        }
+      ]
+    },
+    {
       "id": "t",
       "broadcast_languages": ["ro", "tr"],
       "name": "Radio T",
