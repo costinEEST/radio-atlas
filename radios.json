@@ -5964,6 +5964,129 @@
       }
     },
     {
+      "id": "roks",
+      "broadcast_languages": ["ro"],
+      "name": "Radio ROKS",
+      "mark": "RR",
+      "country": {
+        "code": "md",
+        "name": {
+          "ro": "Republica Moldova",
+          "en": "Moldova"
+        }
+      },
+      "city": {
+        "slug": "chisinau",
+        "name": {
+          "ro": "Chișinău",
+          "en": "Chișinău"
+        }
+      },
+      "language": {
+        "ro": "română",
+        "en": "Romanian"
+      },
+      "modes": ["online", "fm"],
+      "categories": ["rock", "music"],
+      "tags": [],
+      "description": {
+        "ro": "Post de rock clasic din Chișinău, disponibil pe FM și online.",
+        "en": "Classic rock station based in Chișinău, available on FM and online."
+      },
+      "frequencies": [
+        {
+          "city": {
+            "slug": "chisinau",
+            "name": {
+              "ro": "Chișinău",
+              "en": "Chișinău"
+            }
+          },
+          "value": "96.7",
+          "display": {
+            "ro": "96,7",
+            "en": "96.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "balti",
+            "name": {
+              "ro": "Bălți",
+              "en": "Bălți"
+            }
+          },
+          "value": "102.1",
+          "display": {
+            "ro": "102,1",
+            "en": "102.1"
+          },
+          "band": "MHz FM"
+        }
+      ],
+      "listening": {
+        "stream": "https://stream.dixi.md:9443/Roks",
+        "page": "https://radioroks.md/ro/channels",
+        "official": "https://radioroks.md/ro"
+      },
+      "programming": {
+        "ro": "Rock clasic pe canalul principal. Site-ul oferă și canale tematice, inclusiv blues rock, hard rock și rock acustic.",
+        "en": "Classic rock on the main feed. The site also offers themed channels including blues rock, hard rock and acoustic rock."
+      },
+      "history": {
+        "operator": "Radio Top SRL"
+      },
+      "contact": {
+        "address": {
+          "ro": "Str. Bucovinei 9, MD-2075 Chișinău",
+          "en": "9 Bucovinei Street, MD-2075 Chișinău"
+        },
+        "phones": [
+          {
+            "display": "022 811 230",
+            "value": "+37322811230"
+          }
+        ],
+        "email": "contact@radioroks.md"
+      },
+      "verified": "2026-12-13",
+      "sources": [
+        {
+          "label": {
+            "ro": "Despre Radio ROKS și frecvențele FM",
+            "en": "About Radio ROKS and FM frequencies"
+          },
+          "url": "https://radioroks.md/ro/about"
+        },
+        {
+          "label": {
+            "ro": "Hărțile de acoperire FM",
+            "en": "FM coverage maps"
+          },
+          "url": "https://radioroks.md/ro/broadcasting"
+        },
+        {
+          "label": {
+            "ro": "Emisia live și canalele online",
+            "en": "Live broadcast and online channels"
+          },
+          "url": "https://radioroks.md/ro/channels"
+        },
+        {
+          "label": {
+            "ro": "Raportul anual Radio ROKS",
+            "en": "Radio ROKS annual report"
+          },
+          "url": "https://moldova.mom-gmr.org/downloads/Archive/2024/Documents/MDA/42.pdf"
+        }
+      ],
+      "source_note": {
+        "ro": "Pagina „Despre Radio” și raportul anual indică 102,1 MHz la Bălți. Pagina principală afișează 102 FM.",
+        "en": "The About page and annual report list 102.1 MHz in Bălți. The homepage displays 102 FM."
+      }
+    },
+    {
       "id": "chisinau",
       "broadcast_languages": ["ro"],
       "name": "Radio Chișinău",
