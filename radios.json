@@ -8479,6 +8479,1573 @@
         "en": "Online channel numbers differ from the Romanian/foreign-language service names. English is assigned to online channel 1 by RRI; French and Spanish were reported by the user. The Romanian reception page also assigns Sunday Curierul românesc to channel 1. Listed languages are not an exhaustive channel schedule.",
         "ro": "Numerele canalelor online diferă de denumirile serviciilor în română și în limbi străine. RRI indică engleza pe canalul online 1; franceza și spaniola au fost raportate de utilizator. Pagina de recepție în română indică și Curierul românesc duminica pe canalul 1. Limbile enumerate nu reprezintă grila completă a canalului."
       }
+    },
+    {
+      "id": "kossuth",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Kossuth Rádió",
+      "mark": "K",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online",
+        "fm",
+        "am"
+      ],
+      "categories": [
+        "generalist",
+        "news",
+        "culture"
+      ],
+      "description": {
+        "ro": "Radio public maghiar cu știri, istorie, cultură, literatură și interviuri.",
+        "en": "Hungarian public radio with news, history, culture, literature and interviews."
+      },
+      "listening": {
+        "stream": "https://icast.connectmedia.hu/4736/mr1.mp3",
+        "page": "https://mediaklikk.hu/kossuth",
+        "official": "https://mediaklikk.hu/kossuth",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "Emisiuni de actualitate, reviste radiofonice și documentare istorice.",
+        "en": "Spoken-word magazines, current affairs and historical features."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "MédiaKlikk — grilă și arhivă",
+            "en": "MédiaKlikk — schedule and archive"
+          },
+          "url": "https://mediaklikk.hu/kossuth"
+        },
+        {
+          "label": {
+            "ro": "NMHH — registrul național al emițătoarelor FM",
+            "en": "NMHH — national FM transmitter register"
+          },
+          "url": "https://english.nmhh.hu/article/185578/Technical_data_of_UHFFM_national_public_service_radio_broadcasting_transmitters"
+        },
+        {
+          "label": {
+            "ro": "NMHH — registrul emițătoarelor AM",
+            "en": "NMHH — AM transmitter register"
+          },
+          "url": "https://nmhh.hu/cikk/186438/Kozephullamu_radioallomasok"
+        },
+        {
+          "label": {
+            "ro": "NMHH — registrul serviciilor publice și programul AM",
+            "en": "NMHH — public service register and AM schedule"
+          },
+          "url": "https://nmhh.hu/cikk/257356/Kozszolgalati_jegyzek_2026"
+        },
+        {
+          "label": {
+            "ro": "Online Stat — flux audio",
+            "en": "Online Stat — stream"
+          },
+          "url": "https://onlinestat.hu/kossuth-radio/online/1901-38"
+        }
+      ],
+      "frequencies": [
+        {
+          "city": {
+            "slug": "budapest",
+            "name": {
+              "ro": "Budapesta",
+              "en": "Budapest"
+            }
+          },
+          "value": "107.8",
+          "display": {
+            "ro": "107,8",
+            "en": "107.8"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "aggtelek",
+            "name": {
+              "ro": "Aggtelek",
+              "en": "Aggtelek"
+            }
+          },
+          "value": "94.6",
+          "display": {
+            "ro": "94,6",
+            "en": "94.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "bacsalmas",
+            "name": {
+              "ro": "Bácsalmás",
+              "en": "Bácsalmás"
+            }
+          },
+          "value": "95.0",
+          "display": {
+            "ro": "95,0",
+            "en": "95.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "balassagyarmat",
+            "name": {
+              "ro": "Balassagyarmat",
+              "en": "Balassagyarmat"
+            }
+          },
+          "value": "93.7",
+          "display": {
+            "ro": "93,7",
+            "en": "93.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "barcs",
+            "name": {
+              "ro": "Barcs",
+              "en": "Barcs"
+            }
+          },
+          "value": "89.5",
+          "display": {
+            "ro": "89,5",
+            "en": "89.5"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "battonya",
+            "name": {
+              "ro": "Battonya",
+              "en": "Battonya"
+            }
+          },
+          "value": "105.4",
+          "display": {
+            "ro": "105,4",
+            "en": "105.4"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "bekescsaba",
+            "name": {
+              "ro": "Békéscsaba",
+              "en": "Békéscsaba"
+            }
+          },
+          "value": "97.3",
+          "display": {
+            "ro": "97,3",
+            "en": "97.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "cegled",
+            "name": {
+              "ro": "Cegléd",
+              "en": "Cegléd"
+            }
+          },
+          "value": "93.0",
+          "display": {
+            "ro": "93,0",
+            "en": "93.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "csavoly",
+            "name": {
+              "ro": "Csávoly",
+              "en": "Csávoly"
+            }
+          },
+          "value": "96.7",
+          "display": {
+            "ro": "96,7",
+            "en": "96.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "debrecen",
+            "name": {
+              "ro": "Debrecen",
+              "en": "Debrecen"
+            }
+          },
+          "value": "99.7",
+          "display": {
+            "ro": "99,7",
+            "en": "99.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "fehergyarmat",
+            "name": {
+              "ro": "Fehérgyarmat",
+              "en": "Fehérgyarmat"
+            }
+          },
+          "value": "105.9",
+          "display": {
+            "ro": "105,9",
+            "en": "105.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "gerecse",
+            "name": {
+              "ro": "Gerecse",
+              "en": "Gerecse"
+            }
+          },
+          "value": "105.6",
+          "display": {
+            "ro": "105,6",
+            "en": "105.6"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "gyor",
+            "name": {
+              "ro": "Győr",
+              "en": "Győr"
+            }
+          },
+          "value": "87.6",
+          "display": {
+            "ro": "87,6",
+            "en": "87.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kabhegy",
+            "name": {
+              "ro": "Kabhegy",
+              "en": "Kabhegy"
+            }
+          },
+          "value": "107.2",
+          "display": {
+            "ro": "107,2",
+            "en": "107.2"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "kaposvar",
+            "name": {
+              "ro": "Kaposvár",
+              "en": "Kaposvár"
+            }
+          },
+          "value": "96.7",
+          "display": {
+            "ro": "96,7",
+            "en": "96.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "karcag",
+            "name": {
+              "ro": "Karcag",
+              "en": "Karcag"
+            }
+          },
+          "value": "97.9",
+          "display": {
+            "ro": "97,9",
+            "en": "97.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kazincbarcika",
+            "name": {
+              "ro": "Kazincbarcika",
+              "en": "Kazincbarcika"
+            }
+          },
+          "value": "97.7",
+          "display": {
+            "ro": "97,7",
+            "en": "97.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kecskemet",
+            "name": {
+              "ro": "Kecskemét",
+              "en": "Kecskemét"
+            }
+          },
+          "value": "104.9",
+          "display": {
+            "ro": "104,9",
+            "en": "104.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kekes",
+            "name": {
+              "ro": "Kékes",
+              "en": "Kékes"
+            }
+          },
+          "value": "95.5",
+          "display": {
+            "ro": "95,5",
+            "en": "95.5"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "kiskoros",
+            "name": {
+              "ro": "Kiskőrös",
+              "en": "Kiskőrös"
+            }
+          },
+          "value": "88.4",
+          "display": {
+            "ro": "88,4",
+            "en": "88.4"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kiskunhalas",
+            "name": {
+              "ro": "Kiskunhalas",
+              "en": "Kiskunhalas"
+            }
+          },
+          "value": "102.7",
+          "display": {
+            "ro": "102,7",
+            "en": "102.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "komadi",
+            "name": {
+              "ro": "Komádi",
+              "en": "Komádi"
+            }
+          },
+          "value": "103.0",
+          "display": {
+            "ro": "103,0",
+            "en": "103.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "mezokovacshaza",
+            "name": {
+              "ro": "Mezőkovácsháza",
+              "en": "Mezőkovácsháza"
+            }
+          },
+          "value": "88.3",
+          "display": {
+            "ro": "88,3",
+            "en": "88.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "miskolc",
+            "name": {
+              "ro": "Miskolc",
+              "en": "Miskolc"
+            }
+          },
+          "value": "97.1",
+          "display": {
+            "ro": "97,1",
+            "en": "97.1"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "mosonmagyarovar",
+            "name": {
+              "ro": "Mosonmagyaróvár",
+              "en": "Mosonmagyaróvár"
+            }
+          },
+          "value": "95.0",
+          "display": {
+            "ro": "95,0",
+            "en": "95.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "nagyatad",
+            "name": {
+              "ro": "Nagyatád",
+              "en": "Nagyatád"
+            }
+          },
+          "value": "104.1",
+          "display": {
+            "ro": "104,1",
+            "en": "104.1"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "nagybajom",
+            "name": {
+              "ro": "Nagybajom",
+              "en": "Nagybajom"
+            }
+          },
+          "value": "105.2",
+          "display": {
+            "ro": "105,2",
+            "en": "105.2"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "nagykanizsa",
+            "name": {
+              "ro": "Nagykanizsa",
+              "en": "Nagykanizsa"
+            }
+          },
+          "value": "90.2",
+          "display": {
+            "ro": "90,2",
+            "en": "90.2"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "ozd",
+            "name": {
+              "ro": "Ózd",
+              "en": "Ózd"
+            }
+          },
+          "value": "90.3",
+          "display": {
+            "ro": "90,3",
+            "en": "90.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "paks",
+            "name": {
+              "ro": "Paks",
+              "en": "Paks"
+            }
+          },
+          "value": "92.0",
+          "display": {
+            "ro": "92,0",
+            "en": "92.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "pecs",
+            "name": {
+              "ro": "Pécs",
+              "en": "Pécs"
+            }
+          },
+          "value": "95.9",
+          "display": {
+            "ro": "95,9",
+            "en": "95.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "salgotarjan",
+            "name": {
+              "ro": "Salgótarján",
+              "en": "Salgótarján"
+            }
+          },
+          "value": "107.4",
+          "display": {
+            "ro": "107,4",
+            "en": "107.4"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "sarvar",
+            "name": {
+              "ro": "Sárvár",
+              "en": "Sárvár"
+            }
+          },
+          "value": "96.0",
+          "display": {
+            "ro": "96,0",
+            "en": "96.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "satoraljaujhely",
+            "name": {
+              "ro": "Sátoraljaújhely",
+              "en": "Sátoraljaújhely"
+            }
+          },
+          "value": "91.9",
+          "display": {
+            "ro": "91,9",
+            "en": "91.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "sopron",
+            "name": {
+              "ro": "Sopron",
+              "en": "Sopron"
+            }
+          },
+          "value": "96.8",
+          "display": {
+            "ro": "96,8",
+            "en": "96.8"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szeged",
+            "name": {
+              "ro": "Szeged",
+              "en": "Szeged"
+            }
+          },
+          "value": "90.3",
+          "display": {
+            "ro": "90,3",
+            "en": "90.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szekesfehervar",
+            "name": {
+              "ro": "Székesfehérvár",
+              "en": "Székesfehérvár"
+            }
+          },
+          "value": "92.3",
+          "display": {
+            "ro": "92,3",
+            "en": "92.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szekszard",
+            "name": {
+              "ro": "Szekszárd",
+              "en": "Szekszárd"
+            }
+          },
+          "value": "99.0",
+          "display": {
+            "ro": "99,0",
+            "en": "99.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szentes",
+            "name": {
+              "ro": "Szentes",
+              "en": "Szentes"
+            }
+          },
+          "value": "100.4",
+          "display": {
+            "ro": "100,4",
+            "en": "100.4"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szolnok",
+            "name": {
+              "ro": "Szolnok",
+              "en": "Szolnok"
+            }
+          },
+          "value": "94.3",
+          "display": {
+            "ro": "94,3",
+            "en": "94.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szombathely",
+            "name": {
+              "ro": "Szombathely",
+              "en": "Szombathely"
+            }
+          },
+          "value": "93.0",
+          "display": {
+            "ro": "93,0",
+            "en": "93.0"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "tamasi",
+            "name": {
+              "ro": "Tamási",
+              "en": "Tamási"
+            }
+          },
+          "value": "99.6",
+          "display": {
+            "ro": "99,6",
+            "en": "99.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "telkibanya",
+            "name": {
+              "ro": "Telkibánya",
+              "en": "Telkibánya"
+            }
+          },
+          "value": "90.2",
+          "display": {
+            "ro": "90,2",
+            "en": "90.2"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "tokaj",
+            "name": {
+              "ro": "Tokaj",
+              "en": "Tokaj"
+            }
+          },
+          "value": "97.5",
+          "display": {
+            "ro": "97,5",
+            "en": "97.5"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "uzd",
+            "name": {
+              "ro": "Úzd",
+              "en": "Úzd"
+            }
+          },
+          "value": "101.5",
+          "display": {
+            "ro": "101,5",
+            "en": "101.5"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "vasvar",
+            "name": {
+              "ro": "Vasvár",
+              "en": "Vasvár"
+            }
+          },
+          "value": "91.6",
+          "display": {
+            "ro": "91,6",
+            "en": "91.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "zalaegerszeg",
+            "name": {
+              "ro": "Zalaegerszeg",
+              "en": "Zalaegerszeg"
+            }
+          },
+          "value": "102.6",
+          "display": {
+            "ro": "102,6",
+            "en": "102.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "solt",
+            "name": {
+              "ro": "Solt",
+              "en": "Solt"
+            }
+          },
+          "value": "540",
+          "display": {
+            "ro": "540",
+            "en": "540"
+          },
+          "band": "kHz AM",
+          "note": {
+            "ro": "Zilnic, 04:25–22:31, ora locală, conform NMHH.",
+            "en": "Daily 04:25–22:31 local time according to NMHH."
+          }
+        }
+      ],
+      "frequency_verification": {
+        "checked": "2026-12-21",
+        "source_updated": "2026-12-03",
+        "note": {
+          "ro": "Locațiile FM urmează registrul NMHH; recepția efectivă nu a fost verificată.",
+          "en": "FM sites follow the NMHH register; live reception was not checked."
+        }
+      },
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
+    },
+    {
+      "id": "bartok",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Bartók Rádió",
+      "mark": "B",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online",
+        "fm"
+      ],
+      "categories": [
+        "classical",
+        "music",
+        "jazz",
+        "culture"
+      ],
+      "description": {
+        "ro": "Radio public de muzică clasică, cu concerte, operă, jazz și reviste culturale.",
+        "en": "Public classical music radio with concerts, opera, jazz and cultural magazines."
+      },
+      "listening": {
+        "stream": "https://icast.connectmedia.hu/4742/mr3hq.mp3",
+        "page": "https://mediaklikk.hu/bartok/",
+        "official": "https://mediaklikk.hu/bartok/",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "Înregistrări de concerte, interviuri cu artiști și istoria muzicii.",
+        "en": "Concert recordings, artist interviews and music history."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "MédiaKlikk — grilă și arhivă",
+            "en": "MédiaKlikk — schedule and archive"
+          },
+          "url": "https://mediaklikk.hu/bartok/"
+        },
+        {
+          "label": {
+            "ro": "NMHH — registrul național al emițătoarelor FM",
+            "en": "NMHH — national FM transmitter register"
+          },
+          "url": "https://english.nmhh.hu/article/185578/Technical_data_of_UHFFM_national_public_service_radio_broadcasting_transmitters"
+        },
+        {
+          "label": {
+            "ro": "Online Stat — flux audio",
+            "en": "Online Stat — stream"
+          },
+          "url": "https://onlinestat.hu/bartok-radio/online/1907-48"
+        }
+      ],
+      "frequencies": [
+        {
+          "city": {
+            "slug": "budapest",
+            "name": {
+              "ro": "Budapesta",
+              "en": "Budapest"
+            }
+          },
+          "value": "105.3",
+          "display": {
+            "ro": "105,3",
+            "en": "105.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "debrecen",
+            "name": {
+              "ro": "Debrecen",
+              "en": "Debrecen"
+            }
+          },
+          "value": "106.6",
+          "display": {
+            "ro": "106,6",
+            "en": "106.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "gyor",
+            "name": {
+              "ro": "Győr",
+              "en": "Győr"
+            }
+          },
+          "value": "106.8",
+          "display": {
+            "ro": "106,8",
+            "en": "106.8"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "kabhegy",
+            "name": {
+              "ro": "Kabhegy",
+              "en": "Kabhegy"
+            }
+          },
+          "value": "105.0",
+          "display": {
+            "ro": "105,0",
+            "en": "105.0"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "kekes",
+            "name": {
+              "ro": "Kékes",
+              "en": "Kékes"
+            }
+          },
+          "value": "90.7",
+          "display": {
+            "ro": "90,7",
+            "en": "90.7"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "kiskoros",
+            "name": {
+              "ro": "Kiskőrös",
+              "en": "Kiskőrös"
+            }
+          },
+          "value": "105.9",
+          "display": {
+            "ro": "105,9",
+            "en": "105.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "komadi",
+            "name": {
+              "ro": "Komádi",
+              "en": "Komádi"
+            }
+          },
+          "value": "105.1",
+          "display": {
+            "ro": "105,1",
+            "en": "105.1"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "miskolc",
+            "name": {
+              "ro": "Miskolc",
+              "en": "Miskolc"
+            }
+          },
+          "value": "107.5",
+          "display": {
+            "ro": "107,5",
+            "en": "107.5"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "nagykanizsa",
+            "name": {
+              "ro": "Nagykanizsa",
+              "en": "Nagykanizsa"
+            }
+          },
+          "value": "104.7",
+          "display": {
+            "ro": "104,7",
+            "en": "104.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "pecs",
+            "name": {
+              "ro": "Pécs",
+              "en": "Pécs"
+            }
+          },
+          "value": "107.6",
+          "display": {
+            "ro": "107,6",
+            "en": "107.6"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "sopron",
+            "name": {
+              "ro": "Sopron",
+              "en": "Sopron"
+            }
+          },
+          "value": "107.9",
+          "display": {
+            "ro": "107,9",
+            "en": "107.9"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szeged",
+            "name": {
+              "ro": "Szeged",
+              "en": "Szeged"
+            }
+          },
+          "value": "105.7",
+          "display": {
+            "ro": "105,7",
+            "en": "105.7"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "szentes",
+            "name": {
+              "ro": "Szentes",
+              "en": "Szentes"
+            }
+          },
+          "value": "107.3",
+          "display": {
+            "ro": "107,3",
+            "en": "107.3"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "tokaj",
+            "name": {
+              "ro": "Tokaj",
+              "en": "Tokaj"
+            }
+          },
+          "value": "105.5",
+          "display": {
+            "ro": "105,5",
+            "en": "105.5"
+          },
+          "band": "MHz FM"
+        },
+        {
+          "city": {
+            "slug": "uzd",
+            "name": {
+              "ro": "Úzd",
+              "en": "Úzd"
+            }
+          },
+          "value": "106.9",
+          "display": {
+            "ro": "106,9",
+            "en": "106.9"
+          },
+          "band": "MHz FM",
+          "location_type": "transmitter"
+        },
+        {
+          "city": {
+            "slug": "vasvar",
+            "name": {
+              "ro": "Vasvár",
+              "en": "Vasvár"
+            }
+          },
+          "value": "106.9",
+          "display": {
+            "ro": "106,9",
+            "en": "106.9"
+          },
+          "band": "MHz FM"
+        }
+      ],
+      "frequency_verification": {
+        "checked": "2026-12-21",
+        "source_updated": "2026-12-03",
+        "note": {
+          "ro": "Locațiile FM urmează registrul NMHH; recepția efectivă nu a fost verificată.",
+          "en": "FM sites follow the NMHH register; live reception was not checked."
+        }
+      },
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
+    },
+    {
+      "id": "tilos",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Tilos Rádió",
+      "mark": "TR",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online",
+        "fm"
+      ],
+      "categories": [
+        "culture",
+        "music"
+      ],
+      "description": {
+        "ro": "Radio comunitar independent cu dezbateri, muzică alternativă și programe culturale tematice.",
+        "en": "Independent community radio with discussions, alternative music and thematic cultural programs."
+      },
+      "listening": {
+        "stream": "https://stream.tilos.hu/tilos",
+        "page": "https://radio.tilos.hu/",
+        "official": "https://tilos.hu/",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "Dezbateri, teme literare și culturale, muzică eclectică și o arhivă vastă.",
+        "en": "Talk shows, literary and cultural topics, eclectic music and an extensive archive."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "Tilos — istoric și programe",
+            "en": "Tilos — history and programming"
+          },
+          "url": "https://tilos.hu/page/info"
+        },
+        {
+          "label": {
+            "ro": "Tilos — ascultare live",
+            "en": "Tilos — live player"
+          },
+          "url": "https://radio.tilos.hu/"
+        },
+        {
+          "label": {
+            "ro": "Tilos — server audio",
+            "en": "Tilos — stream server"
+          },
+          "url": "https://stream.tilos.hu/status.xsl"
+        }
+      ],
+      "frequencies": [
+        {
+          "city": {
+            "slug": "budapest",
+            "name": {
+              "ro": "Budapesta",
+              "en": "Budapest"
+            }
+          },
+          "value": "90.3",
+          "display": {
+            "ro": "90,3",
+            "en": "90.3"
+          },
+          "band": "MHz FM"
+        }
+      ],
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
+    },
+    {
+      "id": "klubradio",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Klubrádió",
+      "mark": "KR",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online"
+      ],
+      "categories": [
+        "news",
+        "culture"
+      ],
+      "description": {
+        "ro": "Radio de dezbateri despre actualitate, societate și cultură.",
+        "en": "Talk radio featuring current affairs, society and culture."
+      },
+      "listening": {
+        "stream": "https://hu-stream02.klubradio.hu:8443/bpstream",
+        "page": "https://www.klubradio.hu/",
+        "official": "https://www.klubradio.hu/",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "Emisiuni tematice, inclusiv Utcafront, și dezbateri de actualitate.",
+        "en": "Thematic programs include Utcafront and public affairs discussions."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "MyOnlineRadio — ascultare live, format și grilă",
+            "en": "MyOnlineRadio — live player, format and schedule"
+          },
+          "url": "https://myonlineradio.hu/klubradio"
+        },
+        {
+          "label": {
+            "ro": "TingFM — flux direct",
+            "en": "TingFM — direct stream"
+          },
+          "url": "https://tingfm.com/radio/63783"
+        }
+      ],
+      "frequency": {
+        "value": null,
+        "display": {
+          "ro": "Online",
+          "en": "Online"
+        },
+        "band": ""
+      },
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
+    },
+    {
+      "id": "klasszik",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Klasszik Rádió 92.1",
+      "mark": "K",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online",
+        "fm"
+      ],
+      "categories": [
+        "classical",
+        "music",
+        "culture"
+      ],
+      "description": {
+        "ro": "Muzică clasică, coloane sonore și interviuri culturale din Budapesta.",
+        "en": "Classical music, film scores and cultural interviews from Budapest."
+      },
+      "listening": {
+        "stream": "https://www.klasszikradio.hu/klasszik.mp3",
+        "page": "https://klasszikradio.hu/",
+        "official": "https://klasszikradio.hu/",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "Nyitány și Intermezzo prezintă evenimente culturale, interviuri și istorie.",
+        "en": "Nyitány and Intermezzo cover cultural events, interviews and history."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "Klasszik Rádió — site oficial",
+            "en": "Klasszik Rádió — official site"
+          },
+          "url": "https://klasszikradio.hu/"
+        },
+        {
+          "label": {
+            "ro": "MyOnlineRadio — grilă și frecvență",
+            "en": "MyOnlineRadio — schedule and frequency"
+          },
+          "url": "https://myonlineradio.hu/klasszik-radio"
+        },
+        {
+          "label": {
+            "ro": "Online Stream — flux direct",
+            "en": "Online Stream — direct stream"
+          },
+          "url": "https://onlinestream.live/klasszik-radio-921/online/3281-1"
+        }
+      ],
+      "frequencies": [
+        {
+          "city": {
+            "slug": "budapest",
+            "name": {
+              "ro": "Budapesta",
+              "en": "Budapest"
+            }
+          },
+          "value": "92.1",
+          "display": {
+            "ro": "92,1",
+            "en": "92.1"
+          },
+          "band": "MHz FM"
+        }
+      ],
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
+    },
+    {
+      "id": "trend",
+      "broadcast_languages": [
+        "hu"
+      ],
+      "name": "Trend FM",
+      "mark": "TF",
+      "country": {
+        "code": "hu",
+        "name": {
+          "ro": "Ungaria",
+          "en": "Hungary"
+        }
+      },
+      "city": {
+        "slug": "budapest",
+        "name": {
+          "ro": "Budapesta",
+          "en": "Budapest"
+        }
+      },
+      "language": {
+        "ro": "maghiară",
+        "en": "Hungarian"
+      },
+      "modes": [
+        "online",
+        "fm"
+      ],
+      "categories": [
+        "news",
+        "culture",
+        "music",
+        "jazz"
+      ],
+      "description": {
+        "ro": "Știri economice și de afaceri, reviste culturale și jazz.",
+        "en": "Business and economic news, cultural magazines and jazz."
+      },
+      "listening": {
+        "stream": "https://radio.trendfm.hu:443/trendfm_192k",
+        "page": "https://trendfm.hu/",
+        "official": "https://trendfm.hu/",
+        "stream_note": {
+          "en": "The stream returned audio over HTTPS; browser playback timed out in testing. Use the listening page if needed.",
+          "ro": "Fluxul a furnizat audio prin HTTPS; testul de redare în browser a expirat. Folosește pagina de ascultare dacă este necesar."
+        }
+      },
+      "programming": {
+        "ro": "A Földgömb tratează geografia și explorarea. Reggeli Monitor prezintă teme economice.",
+        "en": "A Földgömb covers geography and exploration. Reggeli Monitor covers economics."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-21",
+      "sources": [
+        {
+          "label": {
+            "ro": "MyOnlineRadio — format, frecvență și ascultare",
+            "en": "MyOnlineRadio — format, frequency and player"
+          },
+          "url": "https://myonlineradio.hu/gazdasagi-radio"
+        },
+        {
+          "label": {
+            "ro": "A Földgömb — emisiune radio",
+            "en": "A Földgömb — radio program"
+          },
+          "url": "https://afoldgomb.hu/"
+        },
+        {
+          "label": {
+            "ro": "Online Stream — flux direct",
+            "en": "Online Stream — direct stream"
+          },
+          "url": "https://onlinestream.live/trend-fm/online/1022-1"
+        }
+      ],
+      "frequencies": [
+        {
+          "city": {
+            "slug": "budapest",
+            "name": {
+              "ro": "Budapesta",
+              "en": "Budapest"
+            }
+          },
+          "value": "94.2",
+          "display": {
+            "ro": "94,2",
+            "en": "94.2"
+          },
+          "band": "MHz FM"
+        }
+      ],
+      "source_note": {
+        "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
+        "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
+      }
     }
   ]
 }
