@@ -2377,6 +2377,274 @@
       }
     },
     {
+      "id": "timisoara",
+      "broadcast_languages": [
+        "ro",
+        "hu",
+        "de",
+        "sr",
+        "cs",
+        "sk",
+        "bg",
+        "uk"
+      ],
+      "name": "Radio România Timișoara",
+      "mark": "TM",
+      "country": {
+        "code": "ro",
+        "name": {
+          "en": "Romania",
+          "ro": "România"
+        }
+      },
+      "city": {
+        "slug": "timisoara",
+        "name": {
+          "en": "Timișoara",
+          "ro": "Timișoara"
+        }
+      },
+      "county": {
+        "en": "Timiș",
+        "ro": "Timiș"
+      },
+      "language": {
+        "en": "Romanian, Hungarian, German and other minority languages",
+        "ro": "română, maghiară, germană și alte limbi minoritare"
+      },
+      "modes": [
+        "online",
+        "fm",
+        "am"
+      ],
+      "categories": [
+        "generalist",
+        "news",
+        "music",
+        "culture"
+      ],
+      "tags": [
+        {
+          "en": "Regional",
+          "ro": "Regional"
+        },
+        {
+          "en": "Temesvári Rádió",
+          "ro": "Temesvári Rádió"
+        }
+      ],
+      "description": {
+        "en": "Public regional radio for western Romania, with local news, music, culture and minority-language programs including Temesvári Rádió.",
+        "ro": "Post public regional pentru vestul României, cu știri locale, muzică, cultură și emisiuni în limbile minorităților, inclusiv Temesvári Rádió."
+      },
+      "frequencies": [
+        {
+          "city": {
+            "slug": "timisoara",
+            "name": {
+              "en": "Timișoara",
+              "ro": "Timișoara"
+            }
+          },
+          "value": "105.9",
+          "display": {
+            "en": "105.9",
+            "ro": "105,9"
+          },
+          "band": "MHz FM",
+          "note": {
+            "en": "Urseni transmitter. Hungarian program scheduled at 20:00–21:00 and 02:00–03:00 local time.",
+            "ro": "Emițător Urseni. Emisiune în maghiară programată între 20:00 și 21:00 și între 02:00 și 03:00, ora locală."
+          }
+        },
+        {
+          "city": {
+            "slug": "arad",
+            "name": {
+              "en": "Arad",
+              "ro": "Arad"
+            }
+          },
+          "value": "102.9",
+          "display": {
+            "en": "102.9",
+            "ro": "102,9"
+          },
+          "band": "MHz FM",
+          "note": {
+            "en": "Arad FM carries local programs and shared Timișoara programming.",
+            "ro": "Arad FM transmite emisiuni locale și programe comune cu Radio Timișoara."
+          }
+        },
+        {
+          "city": {
+            "slug": "faget",
+            "name": {
+              "en": "Făget",
+              "ro": "Făget"
+            }
+          },
+          "value": "103.6",
+          "display": {
+            "en": "103.6",
+            "ro": "103,6"
+          },
+          "band": "MHz FM",
+          "note": {
+            "en": "Coșevița transmitter.",
+            "ro": "Emițător Coșevița."
+          }
+        },
+        {
+          "city": {
+            "slug": "petrosani",
+            "name": {
+              "en": "Petroșani",
+              "ro": "Petroșani"
+            }
+          },
+          "value": "101.5",
+          "display": {
+            "en": "101.5",
+            "ro": "101,5"
+          },
+          "band": "MHz FM",
+          "note": {
+            "en": "Parâng transmitter. Carries FM and AM programming at different times.",
+            "ro": "Emițător Parâng. Preia programele FM și AM în intervale diferite."
+          }
+        },
+        {
+          "city": {
+            "slug": "timisoara",
+            "name": {
+              "en": "Timișoara",
+              "ro": "Timișoara"
+            }
+          },
+          "value": "630",
+          "display": {
+            "en": "630",
+            "ro": "630"
+          },
+          "band": "kHz AM",
+          "note": {
+            "en": "Orțișoara transmitter. Hungarian program at 14:00–15:00 local time. No AM transmission between 22:00 and 06:00, according to the broadcaster.",
+            "ro": "Emițător Orțișoara. Emisiune în maghiară între 14:00 și 15:00, ora locală. Emisia AM este întreruptă între 22:00 și 06:00, potrivit radiodifuzorului."
+          }
+        }
+      ],
+      "listening": {
+        "stream": "https://stream4.srr.ro:8443/timisoara-fm",
+        "page": "https://www.radiotimisoara.ro/live-radio-timisoara-fm",
+        "official": "https://www.radiotimisoara.ro",
+        "stream_note": {
+          "en": "Official FM stream. Playback and audio progress confirmed on 22 December 2026. Other live feeds and recordings are available on the official site.",
+          "ro": "Flux FM oficial. Redare și progres audio confirmate la 22 decembrie 2026. Alte fluxuri live și înregistrări sunt disponibile pe site-ul oficial."
+        }
+      },
+      "programming": {
+        "en": "Regional news, interviews, sports, music, culture and minority-language programs. Temesvári Rádió offers Hungarian news, cultural features and music.",
+        "ro": "Știri regionale, interviuri, sport, muzică, cultură și emisiuni în limbile minorităților. Temesvári Rádió oferă știri, rubrici culturale și muzică în maghiară."
+      },
+      "history": {
+        "first_broadcast": {
+          "en": "5 May 1955",
+          "ro": "5 mai 1955"
+        },
+        "operator": {
+          "en": "Romanian Radio Broadcasting Corporation",
+          "ro": "Societatea Română de Radiodifuziune"
+        }
+      },
+      "contact": {
+        "address": {
+          "en": "14A J. H. Pestalozzi Street, Timișoara, 300115",
+          "ro": "Str. J. H. Pestalozzi nr. 14A, Timișoara, 300115"
+        },
+        "phones": [
+          {
+            "display": "0256 491 085",
+            "value": "+40256491085"
+          }
+        ],
+        "email": "secretariat@radiotimisoara.ro"
+      },
+      "verified": "2026-12-22",
+      "sources": [
+        {
+          "label": {
+            "en": "Official website",
+            "ro": "Site oficial"
+          },
+          "url": "https://www.radiotimisoara.ro"
+        },
+        {
+          "label": {
+            "en": "Temesvári Rádió — Facebook",
+            "ro": "Temesvári Rádió — Facebook"
+          },
+          "url": "https://www.facebook.com/temesvariradio"
+        },
+        {
+          "label": {
+            "en": "Hungarian editorial service — recordings and interviews",
+            "ro": "Redacția maghiară — înregistrări și interviuri"
+          },
+          "url": "https://www.radiotimisoara.ro/magyar-szerkesztoseg-musorok-interjuk-riportok"
+        },
+        {
+          "label": {
+            "en": "About and contact",
+            "ro": "Despre și contact"
+          },
+          "url": "https://www.radiotimisoara.ro/despre-radio-timisoara"
+        },
+        {
+          "label": {
+            "en": "FM and AM frequencies",
+            "ro": "Frecvențe FM și AM"
+          },
+          "url": "https://www.radiotimisoara.ro/receptie-2/receptia-fm-am"
+        },
+        {
+          "label": {
+            "en": "FM schedule",
+            "ro": "Grilă FM"
+          },
+          "url": "https://www.radiotimisoara.ro/program-radio-timisoara-fm"
+        },
+        {
+          "label": {
+            "en": "Live and recorded programs",
+            "ro": "Emisiuni live și înregistrate"
+          },
+          "url": "https://www.radiotimisoara.ro/asculta"
+        },
+        {
+          "label": {
+            "en": "Minority-language programs",
+            "ro": "Emisiuni în limbile minorităților"
+          },
+          "url": "https://www.radiotimisoara.ro/dedicatii"
+        },
+        {
+          "label": {
+            "en": "Temesvári Rádió — Hungarian editorial service",
+            "ro": "Temesvári Rádió — redacția maghiară"
+          },
+          "url": "https://temesvaros.ro/temesvari-radio/"
+        },
+        {
+          "label": {
+            "en": "FM live player",
+            "ro": "Player FM live"
+          },
+          "url": "https://www.radiotimisoara.ro/live-radio-timisoara-fm"
+        }
+      ]
+    },
+    {
       "id": "europa",
       "broadcast_languages": ["ro"],
       "name": "Europa FM",
