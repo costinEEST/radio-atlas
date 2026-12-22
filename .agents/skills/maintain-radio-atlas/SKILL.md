@@ -25,7 +25,7 @@ Read only the references needed for the requested work:
 | Change shared audio or compact player behavior                            | [Playback invariants and checks](references/playback.md)                                                                       |
 | Change locale behavior or publish a language                              | [Localization and publishing](references/localization.md), plus catalog rules for translated station fields                    |
 | Recover a missing source or inspect a PDF                                 | [PDF research](references/pdf-research.md)                                                                                     |
-| Chrome MCP reports a profile-in-use error                                 | [Browser recovery](references/browser-recovery.md)                                                                             |
+| Chrome MCP fails to connect, open pages or run browser checks             | Shared `troubleshoot-chrome-mcp` skill (see Troubleshooting below)                                                            |
 
 Consult `modern-web-guidance` before writing HTML/CSS/client-side JavaScript, as described in the frontend reference. Skip it for data-only catalog edits, research, documentation, skills, Git, tooling and non-browser scripts. Browser validation alone does not trigger a lookup.
 
@@ -84,7 +84,7 @@ Resolve that validator path from the local installation on other machines. Keep 
 
 - **Catalog fails to hydrate:** use HTTP rather than `file:`, inspect JSON syntax and network/console failures, and reload without cache before judging a data edit.
 - **Official source unavailable:** follow the archive/PDF reference and label archived evidence. A login or access-control page does not verify the intended source.
-- **Chrome profile in use:** follow the browser recovery reference; do not target ordinary browser processes or delete the profile.
+- **Chrome MCP failure:** load the shared `troubleshoot-chrome-mcp` skill from the available skills list. If it is unavailable there, read `~/Desktop/github/dotfiles/skills/troubleshoot-chrome-mcp/SKILL.md` if present, or the [upstream skill](https://raw.githubusercontent.com/costinEEST/dotfiles/refs/heads/main/skills/troubleshoot-chrome-mcp/SKILL.md). Follow its recovery procedure, then resume the browser checks. If recovery fails, report the specific blocker before using a fallback. A login or access-control page does not verify the intended source.
 - **Tool, network or cache access denied:** use the environment's permission mechanism for the specific operation. Report the exact blocker and use a suitable fallback when recovery fails.
 - **Stream fails:** retain the verified listening-page fallback and distinguish link reachability from actual audio playback; do not invent a replacement stream.
 
