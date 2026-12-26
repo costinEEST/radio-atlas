@@ -10314,6 +10314,89 @@
         "en": "HTTP checks returned audio data and the listening page was reachable on 21 December 2026. Browser playback did not advance during the test.",
         "ro": "Verificările HTTP au returnat date audio, iar pagina de ascultare a fost accesibilă la 21 decembrie 2026. Redarea în browser nu a avansat în timpul testului."
       }
+    },
+    {
+      "id": "world-salsa",
+      "broadcast_languages": [
+        "en",
+        "es"
+      ],
+      "name": "World Salsa Radio",
+      "mark": "WSR",
+      "country": {
+        "code": "us",
+        "name": {
+          "ro": "Statele Unite",
+          "en": "United States"
+        }
+      },
+      "city": {
+        "slug": "san-francisco",
+        "name": {
+          "ro": "San Francisco",
+          "en": "San Francisco"
+        }
+      },
+      "language": {
+        "ro": "engleză, spaniolă",
+        "en": "English, Spanish"
+      },
+      "modes": [
+        "online"
+      ],
+      "categories": [
+        "music"
+      ],
+      "description": {
+        "ro": "Radio online din San Francisco dedicat muzicii salsa și afro-latine. Felipe Martinez și Orlando Felix au fondat postul în aprilie 2020.",
+        "en": "San Francisco internet station dedicated to salsa and Afro-Latin music. Felipe Martinez and Orlando Felix founded it in April 2020."
+      },
+      "frequency": {
+        "value": null,
+        "display": {
+          "ro": "Online",
+          "en": "Online"
+        },
+        "band": ""
+      },
+      "listening": {
+        "stream": "https://hello.citrus3.com:8092/stream",
+        "page": "https://worldsalsaradio.com/",
+        "official": "https://worldsalsaradio.com/"
+      },
+      "programming": {
+        "ro": "DJ din întreaga lume prezintă muzica și poveștile artiștilor. DJ V transmite lunar din Grecia emisiunea Alegria.",
+        "en": "DJs from around the world share music and the stories behind it. DJ V hosts Alegria monthly from Greece."
+      },
+      "tags": [],
+      "history": {},
+      "contact": {
+        "phones": []
+      },
+      "verified": "2026-12-26",
+      "sources": [
+        {
+          "label": {
+            "ro": "World Salsa Radio — istoric și DJ",
+            "en": "World Salsa Radio — history and DJs"
+          },
+          "url": "https://worldsalsaradio.com/"
+        },
+        {
+          "label": {
+            "ro": "Facebook — pagina postului",
+            "en": "Facebook — station page"
+          },
+          "url": "https://www.facebook.com/WorldSalsaRadio/"
+        },
+        {
+          "label": {
+            "ro": "Verginiya Hristova (DJ V) — emisiunea Alegria pe Instagram",
+            "en": "Verginiya Hristova (DJ V) — Alegria on Instagram"
+          },
+          "url": "https://www.instagram.com/p/DhalVxMtQoI/"
+        }
+      ]
     }
   ]
 }
